@@ -2,6 +2,6 @@
 
 打开你的Internet选项，找到如下页面
 
-![](https://raw.githubusercontent.com/shadowsocksr-backup/shadowsocks-rss/master/img/ssie.png)
+![](https://github.com/maxsky/shadowsocks-rss/raw/master/img/ssie.png)
 
 在红框处取消打钩，然后重启IE或MS edge即可
